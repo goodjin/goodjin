@@ -10,7 +10,7 @@ I care about tools that make thinking, writing, coding, and agent collaboration 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Open Agent Harness](https://github.com/goodjin/open-agent-harness) | A protocol-driven runtime for coding agents, focused on structured tools, explicit agent contracts, and observable multi-agent collaboration. | TypeScript / Bun |
+| [dsh-codex](https://github.com/goodjin/dsh-codex) | A DeepSeek Harness plugin that drives the Codex model row: it calls the Codex `/responses` endpoint directly and reuses the local Codex CLI OAuth credential. | TypeScript |
 | [Markly](https://github.com/goodjin/jianmo) | A WYSIWYG Markdown editor extension for VS Code with rich editing, table support, image handling, PDF/HTML export, and diagnostics. | JavaScript / VS Code |
 | [Lumen](https://github.com/goodjin/Lumen) | A native macOS PDF reader designed for researchers, students, and power users. | Swift / SwiftUI |
 | [Light Finger Browser](https://github.com/goodjin/light-finger-browser) | Browser fingerprint, proxy, browser instance, and stealth runtime orchestration infrastructure. | Go |
