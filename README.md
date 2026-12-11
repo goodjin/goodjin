@@ -11,10 +11,11 @@ I care about tools that make thinking, writing, coding, and agent collaboration 
 | Project | What it is | Stack |
 |---|---|---|
 | [dsh-codex](https://github.com/goodjin/dsh-codex) | A DeepSeek Harness plugin that drives the Codex model row: it calls the Codex `/responses` endpoint directly and reuses the local Codex CLI OAuth credential. | TypeScript |
+| [dsh-superpowers](https://github.com/goodjin/dsh-superpowers) | A DeepSeek Harness preset that runs spec-driven Superpowers workflows, with a different subagent model per skill. | JavaScript / Bun |
+| [open-agent-harness](https://github.com/goodjin/open-agent-harness) | A protocol-driven multi-agent harness runtime: agents declare intent, the runtime enforces boundaries, and multi-agent delegation, handoff, review, and recovery are recorded and governed. | TypeScript |
 | [Markly](https://github.com/goodjin/jianmo) | A WYSIWYG Markdown editor extension for VS Code with rich editing, table support, image handling, PDF/HTML export, and diagnostics. | JavaScript / VS Code |
 | [Lumen](https://github.com/goodjin/Lumen) | A native macOS PDF reader designed for researchers, students, and power users. | Swift / SwiftUI |
 | [Light Finger Browser](https://github.com/goodjin/light-finger-browser) | Browser fingerprint, proxy, browser instance, and stealth runtime orchestration infrastructure. | Go |
-| [Superpowers Controller](https://github.com/goodjin/superpowers-controller) | A stateful OpenCode plugin for guided Superpowers workflows: design, planning, execution, verification, and review. | TypeScript / Bun |
 
 ## Current Focus
 
